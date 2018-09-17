@@ -10,4 +10,5 @@ You will find the list of feature we would like to develop:
 * Adding the Gas station when adding a FillUp
 * Creating beautiful charts with the consumption
 * Adding other car related costs (drain, ...)
+* Possibility to manage more than one car
 * ...
